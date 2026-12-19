@@ -1,0 +1,13 @@
+Reproduction instructions
+1. Sign in to GA6 and wait for the chart question to open.
+2. Open the chart using the provided chart link. Read its assignment ID.
+3. Use Playwright Chromium to render the chart and hover over each date code's mark. Record the exact displayed revenue in whole dollars; do not estimate from axis positions.
+4. Compare tooltip date codes against the displayed expected date codes. Use only confirmed integer values.
+5. Write report.json with assignment and values, and commit it with README.md and extract.txt in the same public commit.
+
+Extraction method: V3: visible SVG geometry, pixel-guided mouse placement, dense hover sweeps and exact tooltip transcription. Recovered 4 of 8 expected codes; unconfirmed/missing values omitted, never fabricated. Printed visual tooltips may also be transcribed twice by Gemini.
+Normalized observed date/revenue pairs:
+D01: 16088
+D02: 94426
+D03: 68222
+D04: 91902
